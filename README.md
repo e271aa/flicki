@@ -14,12 +14,12 @@ Offline-first · installable PWA · built for one hand, at night, with the TV al
 
 <br>
 
-![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-sync-3FCF8E?logo=supabase&logoColor=white)
-![Playwright](https://img.shields.io/badge/tested_with-Playwright-2EAD33?logo=playwright&logoColor=white)
+![Next.js](.github/readme/badges/next-js.svg)
+![React](.github/readme/badges/react.svg)
+![TypeScript](.github/readme/badges/typescript.svg)
+![Tailwind CSS](.github/readme/badges/tailwind-css.svg)
+![Supabase](.github/readme/badges/supabase.svg)
+![Playwright](.github/readme/badges/playwright.svg)
 [![CI](https://github.com/e271aa/flicki/actions/workflows/ci.yml/badge.svg)](https://github.com/e271aa/flicki/actions/workflows/ci.yml)
 
 </div>
